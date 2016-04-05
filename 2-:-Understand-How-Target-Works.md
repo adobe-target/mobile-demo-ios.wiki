@@ -16,4 +16,4 @@ In this image,
 
 ### Understand how Target works in the SDK
 
-![](https://github.com/adobe-target/mobile-demo/master/wiki-images/L327-L2-how-target-mobile-works.png?raw=true)
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L2-how-target-mobile-works.png?raw=true)
