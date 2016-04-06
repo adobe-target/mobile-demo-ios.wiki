@@ -23,14 +23,12 @@ Now, we have to register a success metric when the user taps the register button
 
 b. Here 'M5-user-registered' is the name of the success metric. You can change the success metric name to something unique and meaningful (eg: user-registered). This will show up in the success metric dropdown in the UI.
 
-![](https://github.com/adobe-target/mobile-demo/blob/master/wiki-images/L327-L3-mbox-confirm-after.png)
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-mbox-confirm-after.png)
 
 
 ### Build the app
 
 Press the play button. 
-
-![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-build-app.png)
 
 Now, you have successfully created a target location and tagged a success metric. Let's go to the UI and create an A/B test. 
 
