@@ -1,0 +1,36 @@
+Now, we are going to create a Target location and track a success metric in the app that you just downloaded. Think of this as a template that you can reuse in different A/B tests to show different offers. 
+
+### Create a Target Location
+
+1) Open Xcode and navigate to **ViewController.m**
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png)
+
+b. Change the target location name.
+
+Here 'M5-welcome-message' is the name of the location. Change the location name to something unique (eg:home-welcome-message). This will show up in the content location dropdown in the UI.
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-create-location-after.png) 
+
+
+### Create a Success Metric
+
+Now, we have to register a success metric when the user taps the register button. 
+
+1) Navigate to RegistrationViewController.h
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png)
+
+b. Here 'M5-user-registered' is the name of the success metric. You can change the success metric name to something unique and meaningful (eg: user-registered). This will show up in the success metric dropdown in the UI.
+
+![](https://github.com/adobe-target/mobile-demo/blob/master/wiki-images/L327-L3-mbox-confirm-after.png)
+
+
+### Build the app
+
+Press the play button. 
+
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-build-app.png)
+
+Now, you have successfully created a target location and tagged a success metric. Let's go to the UI and create an A/B test. 
+
