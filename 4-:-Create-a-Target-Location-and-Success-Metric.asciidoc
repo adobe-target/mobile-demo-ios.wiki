@@ -4,13 +4,13 @@ Now, we are going to create a Target location and track a success metric in the 
 
 1) Open Xcode and navigate to **ViewController.m**
 
-![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png)
+image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png[call]
 
 b. Change the target location name.
 
 Here 'M5-welcome-message' is the name of the location. Change the location name to something unique (eg:home-welcome-message). This will show up in the content location dropdown in the UI.
 
-![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-create-location-after.png) 
+image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-create-location-after.png[create]
 
 
 ### Create a Success Metric
@@ -19,12 +19,11 @@ Now, we have to register a success metric when the user taps the register button
 
 1) Navigate to RegistrationViewController.h
 
-![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png)
+image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png[call]
 
 b. Here 'M5-user-registered' is the name of the success metric. You can change the success metric name to something unique and meaningful (eg: user-registered). This will show up in the success metric dropdown in the UI.
 
-![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-mbox-confirm-after.png)
-
+image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-mbox-confirm-after.png[confirm]
 
 ### Build the app
 
