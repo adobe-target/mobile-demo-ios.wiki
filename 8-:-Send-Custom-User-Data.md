@@ -21,7 +21,7 @@ Here is a sample dictionary. You can copy paste this inside (void)welcomeMessage
                                   @"dealsapp.staging", @"mboxHost",
                                   nil];
 
-Keys with the prefix profile (eg: profile.user.persona) are stored as Profile Paramaters
+Keys with the prefix profile (eg: profile.searchterms) are stored as Profile Paramaters
 Keys with the prefix entity (eg: entity.category.id) are used for recommendations
 Keys that don't have any prefix (eg: userMiles) are mbox paramaters
 
