@@ -42,12 +42,12 @@ Your welcomeMessageCampaign method should look like this
 
 1) Go to AppDelegate.m
 
-2) In application didFinishLaunchingWithOptions, uncomment [ADBMobile setDebugLogging:YES];
+2) In application didFinishLaunchingWithOptions, uncomment or add `[ADBMobile setDebugLogging:YES];`
 This will print detailed debug logs. 
 
 3) Build the app
 
-4) Verify that the parameters are passed in the target call. Search for your target location name in your debug console. You will see a call to adobesummit027.tt.omtrdc.net with all the parameters that you just passed. 
+4) Verify that the parameters are passed in the target call. Search for your target location name in your debug console. You will see a call to YOUR-CLIENT-CODE.tt.omtrdc.net with all the parameters that you just passed. 
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L7-debug.png)
 
