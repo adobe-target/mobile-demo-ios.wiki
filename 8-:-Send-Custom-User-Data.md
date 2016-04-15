@@ -15,10 +15,10 @@ Here is a sample dictionary. You can copy paste this inside (void)welcomeMessage
                                   @"platinum",@"userLevel",
                                   @26500,@"userMiles",
                                   @"1067007",@"entity.id",
+                                  @"dealsapp.qa", @"host",
                                   @"fashion",@"entity.categoryId",
                                   @"millenial", @"profile.user.persona",
                                   @"cohort_5", @"profile.user.cohort",
-                                  @"dealsapp.staging", @"mboxHost",
                                   nil];
 
 Keys with the prefix profile (eg: profile.searchterms) are stored as Profile Paramaters
