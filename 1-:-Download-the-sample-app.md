@@ -20,13 +20,16 @@ If your simulator doesn't look like a phone, set the scale to 50%
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L1-window-scale.png)
 
-### Login to Adobe Mobile Services
+### Login to to the UI
 
-Go to [https://mobilemarketing.adobe.com/](https://mobilemarketing.adobe.com/)
+Option 1: Go to [https://mobilemarketing.adobe.com/](https://mobilemarketing.adobe.com/)
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L1-login.png)
 
+Login in with your marketing cloud credentials.
 
-Login in with your marketing cloud credentials. You can also use the form based experience composer in the Target UI to set up your Activities. If you have the demo app running in the simulator and you are logged in, congrats! You are all set to create your first A/B test.
+Option 2 : Use the [form based experience composer](https://marketing.adobe.com/resources/help/en_US/target/target/t_form_experience_composer.html) in the Target UI to set up your Activities. 
+
+If you have the demo app running in the simulator and you are logged in, congrats! You are all set to create your first A/B test.
  
 
