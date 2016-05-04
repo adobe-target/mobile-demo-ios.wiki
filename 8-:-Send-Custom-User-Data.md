@@ -17,13 +17,13 @@ Here is a sample dictionary. You can copy paste this inside (void)welcomeMessage
                                   @"1067007",@"entity.id",
                                   @"dealsapp.qa", @"host",
                                   @"fashion",@"entity.categoryId",
-                                  @"millenial", @"profile.user.persona",
-                                  @"cohort_5", @"profile.user.cohort",
+                                  @"millenial", @"profile.persona",
+                                  @"cohort_5", @"profile.cohort",
                                   nil];
 
-Keys with the prefix profile (eg: profile.searchterms) are stored as Profile Paramaters
-Keys with the prefix entity (eg: entity.category.id) are used for recommendations
-Keys that don't have any prefix (eg: userMiles) are mbox paramaters
+* Keys with the prefix profile (eg: profile.persona) are stored on the user's profile. These profile attributes can be used across different activities and channels. 
+* Keys that don't have any prefix (eg: userMiles) are mbox parameters. These parameters are available only during the session. 
+* Keys with the prefix entity (eg: entity.category.id) are used for product recommendations. 
 
 ### Send the data to Target
 
