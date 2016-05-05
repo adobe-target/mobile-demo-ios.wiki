@@ -1,8 +1,7 @@
 
 ***
 
-![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png)
- This is an optional step that will help you see sample calls inside a real iOS application. You can also navigate to the corresponding sections of the app's code to see the implementation. 
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png) This is an optional step that will help you see sample calls inside a real iOS application. You can also navigate to the corresponding sections of the app's code to see the implementation. 
 
 ****
 
