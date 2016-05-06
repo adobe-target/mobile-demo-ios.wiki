@@ -12,7 +12,7 @@ Make sure that the **Use HTTPS** option is checked in the Manage App Settings pa
 
 ### Update the config file 
 
-Save the settings and download the config file in your app. 
+Save the settings and download the config file from the UI and update or include it in your app. 
 
 ****
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-warning.png) If you don't have access to mobile marketing UI, you can make changes directly in the config file in your app code but it won't be in sync with the settings page in the UI. 
