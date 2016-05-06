@@ -4,7 +4,8 @@ The samples in this section contain code for iOS. The same patterns apply to And
 
 ***
 
-image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png[info] You can find a list of all the available https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_target_methods.html[Target methods] in the SDK 
+image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png[info] 
+You can find a list of all the available https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_target_methods.html[Target methods] in the SDK 
 
 ***
 
