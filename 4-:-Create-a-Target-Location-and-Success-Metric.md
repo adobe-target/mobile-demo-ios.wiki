@@ -43,11 +43,7 @@ Here is a sample call to load the request.
 Parameter | Description
 --------- | ---------------------
 `targetLoadRequest:myRequest` |	Replace myRequest with the name of your targetLocation in the app.
-NSString *content | Replace content with the actual content coming back from Adobe. The string can be any of the following:
-- XML
-- JSON
-- A plain string
-Use this section of the code to define variables, set image paths, view controller flows, transaction points, or anything else you want to do.
+NSString *content | Replace content with the actual content coming back from Adobe. The string can be any of the following: - XML - JSON - A plain string. Use this section of the code to define variables, set image paths, view controller flows, transaction points, or anything else you want to do.
 `heroImage.image = [UIImage imageNamed:content];` | For example: Take content and set the path for a hero image. 
 
 
