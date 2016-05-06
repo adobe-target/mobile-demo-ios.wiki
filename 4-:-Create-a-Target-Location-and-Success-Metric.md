@@ -43,8 +43,7 @@ Here is a sample call to load the request.
 Parameter | Description
 --------- | ---------------------
 `targetLoadRequest:myRequest` |	Replace myRequest with the name of your targetLocation in the app.
-NSString *content | Replace content with the actual content coming back from Adobe.
-The string can be any of the following:
+NSString *content | Replace content with the actual content coming back from Adobe. The string can be any of the following:
 - XML
 - JSON
 - A plain string
