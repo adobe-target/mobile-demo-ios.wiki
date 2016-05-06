@@ -4,8 +4,7 @@ The samples in this section contain code for iOS. The same patterns apply to And
 
 ***
 
-image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png[info] 
-**Target Methods**
+![info](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png) **Target Methods**
 You can find a list of all the available https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_target_methods.html[Target methods] in the SDK 
 
 ***
@@ -21,13 +20,10 @@ ADBTargetLocationRequest *myRequest = [ADBMobile targetCreateRequestWithName:@"h
 
 Parameter | Description
 --------- | ---------------------
-`ADBTargetLocationRequest *myRequest` | Replace myRequest with the name of your targetLocation in the app. |
-
-`targetCreateRequestWithName:@"heroBanner"` | Replace heroBanner with the name of your targetLocation in Target. This is the same as the mbox name. This hero banner appears in the Target interface. |
-
-`defaultContent:@"default.png”`	| Replace default.png with the value the app uses if Target doesn’t respond.|
-
-`parameters:nil` | Specify profile or mbox parameters. See more information in the 'Passing custom data' section.|
+`ADBTargetLocationRequest *myRequest` | Replace myRequest with the name of your targetLocation in the app.
+`targetCreateRequestWithName:@"heroBanner"` | Replace heroBanner with the name of your targetLocation in Target. This is the same as the mbox name. This hero banner appears in the Target interface.
+`defaultContent:@"default.png”`	| Replace default.png with the value the app uses if Target doesn’t respond.
+`parameters:nil` | Specify profile or mbox parameters. See more information in the 'Passing custom data' section.
 
 
 
