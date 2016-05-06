@@ -19,8 +19,8 @@ ADBTargetLocationRequest *myRequest = [ADBMobile targetCreateRequestWithName:@"h
                                                  parameters:nil];
 ```
 
-Parameter| Description
----------| ---------------------
+Parameter | Description
+--------- | ---------------------
 `ADBTargetLocationRequest *myRequest`| Replace myRequest with the name of your targetLocation in the app.
 `targetCreateRequestWithName:@"heroBanner"`| Replace heroBanner with the name of your targetLocation in Target.
 This is the same as the mbox name. This hero banner appears in the Target interface.
