@@ -12,6 +12,13 @@ You can find a list of all the available https://marketing.adobe.com/resources/h
 
 In order to create a Target location in your app and make a request, there are two primary methods - `targetCreateRequestWithName` and `targetLoadRequest`
 
+```objective-c
+// make your request
+ADBTargetLocationRequest *myRequest = [ADBMobile targetCreateRequestWithName:@"heroBanner"
+defaultContent:@"default.png"
+parameters:nil];
+```
+
 
 
 
