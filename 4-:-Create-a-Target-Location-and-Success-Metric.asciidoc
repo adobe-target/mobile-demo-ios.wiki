@@ -3,7 +3,9 @@ This section includes sample code that can be used as a template for your app.
 The samples in this section contain code for iOS. The same patterns apply to Android. Android-specific syntax can be found in the https://marketing.adobe.com/resources/help/en_US/mobile/android/target_main.html[Android SDK 4.x for Marketing Cloud] Solutions guide.
 
 ***
-![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png) You can find a list of all the available https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_target_methods.html[Target methods] in SDK 
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png) 
+
+You can find a list of all the available https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_target_methods.html[Target methods] in the SDK 
 ***
 
 
