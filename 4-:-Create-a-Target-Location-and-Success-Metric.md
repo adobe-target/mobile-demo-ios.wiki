@@ -12,6 +12,8 @@ You can find a list of all the available https://marketing.adobe.com/resources/h
 
 In order to create a Target location in your app and make a request, there are two primary methods - `targetCreateRequestWithName` and `targetLoadRequest`
 
+Here is a sample call to create a request. 
+
 ```objective-c
 // make your request
 ADBTargetLocationRequest *myRequest = [ADBMobile targetCreateRequestWithName:@"heroBanner"
@@ -34,13 +36,13 @@ Parameter | Description
 
 1) Open Xcode and navigate to **ViewController.m**
 
-image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png[call]
+![call](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png)
 
 b. Change the target location name.
 
 Here 'M5-welcome-message' is the name of the location. Change the location name to something unique (eg:home-welcome-message). This will show up in the content location dropdown in the UI.
 
-image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-create-location-after.png[create]
+![create](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-create-location-after.png)
 
 
 ### Create a Success Metric
@@ -49,11 +51,11 @@ Now, we have to register a success metric when the user taps the register button
 
 1) Navigate to RegistrationViewController.h
 
-image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png[call]
+![call](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-navigation-call.png)
 
 b. Here 'M5-user-registered' is the name of the success metric. You can change the success metric name to something unique and meaningful (eg: user-registered). This will show up in the success metric dropdown in the UI.
 
-image::https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-mbox-confirm-after.png[confirm]
+![confirm](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-mbox-confirm-after.png)
 
 ### Build the app
 
