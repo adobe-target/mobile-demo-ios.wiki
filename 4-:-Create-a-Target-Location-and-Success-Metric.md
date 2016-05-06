@@ -21,13 +21,13 @@ ADBTargetLocationRequest *myRequest = [ADBMobile targetCreateRequestWithName:@"h
 
 Parameter | Description
 --------- | ---------------------
-`ADBTargetLocationRequest *myRequest` | Replace myRequest with the name of your targetLocation in the app.
+`ADBTargetLocationRequest *myRequest` | Replace myRequest with the name of your targetLocation in the app. |
 
-`targetCreateRequestWithName:@"heroBanner"` | Replace heroBanner with the name of your targetLocation in Target. This is the same as the mbox name. This hero banner appears in the Target interface.
+`targetCreateRequestWithName:@"heroBanner"` | Replace heroBanner with the name of your targetLocation in Target. This is the same as the mbox name. This hero banner appears in the Target interface. |
 
-`defaultContent:@"default.png”`	| Replace default.png with the value the app uses if Target doesn’t respond.
+`defaultContent:@"default.png”`	| Replace default.png with the value the app uses if Target doesn’t respond.|
 
-`parameters:nil` | Specify profile or mbox parameters. See more information in the 'Passing custom data' section.
+`parameters:nil` | Specify profile or mbox parameters. See more information in the 'Passing custom data' section.|
 
 
 
