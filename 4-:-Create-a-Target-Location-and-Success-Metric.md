@@ -12,6 +12,8 @@ You can find a list of all the available https://marketing.adobe.com/resources/h
 
 In order to create a Target location in your app and make a request, there are two primary methods - `targetCreateRequestWithName` and `targetLoadRequest`
 
+### Creating a Target location
+
 Here is a sample call to create a request. 
 
 ```objective-c
@@ -28,11 +30,29 @@ Parameter | Description
 `defaultContent:@"default.png”`	| Replace default.png with the value the app uses if Target doesn’t respond.
 `parameters:nil` | Specify profile or mbox parameters. See more information in the 'Passing custom data' section.
 
+Here is a sample call to load the request. 
+
+```objective-c
+// load your request
+[ADBMobile targetLoadRequest:myRequest callback:^(NSString *content) {
+                                     // do something with content
+                                     heroImage.image = [UIImage imageNamed:content];
+}];
+```
+
+Parameter | Description
+--------- | ---------------------
+`targetLoadRequest:myRequest` |	Replace myRequest with the name of your targetLocation in the app.
+NSString *content | Replace content with the actual content coming back from Adobe.
+The string can be any of the following:
+- XML
+- JSON
+- A plain string
+Use this section of the code to define variables, set image paths, view controller flows, transaction points, or anything else you want to do.
+`heroImage.image = [UIImage imageNamed:content];` | For example: Take content and set the path for a hero image. 
 
 
-
-
-### Create a Target Location
+### Create a Target Location (Sample app)
 
 1) Open Xcode and navigate to **ViewController.m**
 
@@ -45,7 +65,7 @@ Here 'M5-welcome-message' is the name of the location. Change the location name 
 ![create](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-create-location-after.png)
 
 
-### Create a Success Metric
+### Create a Success Metric (Sample app)
 
 Now, we have to register a success metric when the user taps the register button. 
 
