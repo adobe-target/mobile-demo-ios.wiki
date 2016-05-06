@@ -43,11 +43,32 @@ Here is a sample call to load the request.
 Parameter | Description
 --------- | ---------------------
 `targetLoadRequest:myRequest` |	Replace myRequest with the name of your targetLocation in the app.
-NSString *content | Replace content with the actual content coming back from Adobe. The string can be any of the following: - XML - JSON - A plain string. Use this section of the code to define variables, set image paths, view controller flows, transaction points, or anything else you want to do.
+NSString *content | Replace content with the actual content coming back from Adobe. The string can be XML,JSON or a plain string. Use this section of the code to define variables, set image paths, view controller flows, transaction points, or anything else you want to do. Target will return the content entered in the UI in the exact same format. 
 `heroImage.image = [UIImage imageNamed:content];` | For example: Take content and set the path for a hero image. 
 
+### Create a Success Metric
 
-### Create a Target Location (Sample app)
+The method `targetCreateOrderConfirmRequestWithName` can be used to track a conversion/success metric in your app. 
+
+```objective-c
+ADBTargetLocationRequest *req = [ADBMobile targetCreateOrderConfirmRequestWithName: "orderConfirm"
+                                           orderId: orderId
+                                           orderTotal: @"39.95"
+                                           productPurchasedId: _galleryItem.title
+                                           parameters: nil];
+[ADBMobile targetLoadRequest: req callback: nil];
+```
+
+Parameter | Description
+--------- | ---------------------
+`orderId` | Replace with a dynamic variable representing a unique order ID.
+`@"39.95"`| Replace with a dynamic variable representing a unique order total.
+`_galleryItem.title` | Replace with a dynamic variable representing a comma-delimited list of products purchased.
+`parameters: nil` | Optional dictionary of additional parameters. 
+
+***
+
+### Example Target Location call in the sample app. 
 
 1) Open Xcode and navigate to **ViewController.m**
 
@@ -60,7 +81,7 @@ Here 'M5-welcome-message' is the name of the location. Change the location name 
 ![create](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L3-create-location-after.png)
 
 
-### Create a Success Metric (Sample app)
+### Example Success metric tracking call in the sample app. 
 
 Now, we have to register a success metric when the user taps the register button. 
 
