@@ -6,7 +6,7 @@ This demo account's report suite isn't enabled to receive Target information. Wh
 
 1) If you include this string in your experience content, Target will return the campaign information that you can send to Analytics.  
 
-${campaign.id}:${campaign.recipe.id}:${campaign.recipe.trafficType} 
+`${campaign.id}:${campaign.recipe.id}:${campaign.recipe.trafficType}` 
 
 2) Go to the UI and click on the 'Free Shipping' experience. Replace the text that is present there with this json blob. In this example, a node with the variable ‘tntVal’ is added to obtain the Activity information. Similarly add this blob for the other experience '10OFF' with an appropriate title and message. 
 
