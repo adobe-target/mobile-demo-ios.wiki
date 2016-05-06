@@ -2,8 +2,9 @@
 
 This section illustrates how you can create an A/B test to show Experience A (Free Shipping) to 50% of the users and Experience B (10% Off) to the other 50%. Our goal is to see how these two experiences impact the registration. 
 
-The screenshots in this section are from the Adobe Mobile Services UI. The same activity can also be created in the Target UI using the '[Form based experience composer](https://marketing.adobe.com/resources/help/en_US/target/target/t_form_experience_composer.html)'
-
+***
+![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/icon-info.png) The screenshots in this section are from the Adobe Mobile Services UI. The same activity can also be created in the Target UI using the '[Form based experience composer](https://marketing.adobe.com/resources/help/en_US/target/target/t_form_experience_composer.html)'
+***
 
 Go back to the Mobile Marketing UI in the browser. 
 
