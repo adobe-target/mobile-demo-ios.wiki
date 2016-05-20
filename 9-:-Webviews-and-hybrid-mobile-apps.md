@@ -1,4 +1,4 @@
-It is very common for apps to embed web content inside native apps using a web view (WKWebView or UIWebView). Apps that follow this methodology are referred to as hybrid apps. 
+It is very common for apps to embed web content or sections of a website using a web view (WKWebView or UIWebView). Apps that follow this methodology are referred to as hybrid apps. 
 
 Although there is no common terminology, apps of this kind can be classified into two categories. 
 
