@@ -21,6 +21,8 @@ You can download the Phonegap plugins for iOS and Android inside the 'Manage App
 You can find more information on implemenation and the available Target methods here
 
 [PhoneGap iOS Plugin](https://marketing.adobe.com/resources/help/en_US/mobile/ios/phonegap.html)
+
+
 [PhoneGap Android Plugin](https://marketing.adobe.com/resources/help/en_US/mobile/android/phonegap.html)
 
 
