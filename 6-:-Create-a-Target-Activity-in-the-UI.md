@@ -22,16 +22,15 @@ In the 'Name' box type Welcome Message Test.
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L4-activity-settings.png)
 
-5) Don't change the Audience. Leave it as it is. 
 
-6) In the content location box, type the name of your Target location that you created in the previous step. Eg: home-welcome-message. The content location name is case sensitive. This should exactly match what you typed in xcode. 
+5) In the content location box, type the name of your Target location that you created in the previous step. Eg: home-welcome-message. The content location name is case sensitive. This should exactly match what you typed in xcode. 
 
 `Don't worry if your location name isn't showing up in the dropdown. Type in the exact name.`
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L4-content-location.png)
 
 
-7) Click the Test experience box that says 'control'. 
+6) Click the Test experience box that says 'control'. 
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L4-control.png)
 
@@ -47,13 +46,13 @@ Now you have added two experiences and you are allocating 50% traffic to each ex
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L4-experiences.png)
 
-8) Type your success location (eg: user-registered) in the success location box. This field is case sensitive as well and should exactly match what you tagged in xcode. 
+7) Type your success location (eg: user-registered) in the success location box. This field is case sensitive as well and should exactly match what you tagged in xcode. 
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L4-success-metric.png)
 
-9) Save the activity, make sure you see the conformation message.   
+8) Save the activity, make sure you see the conformation message.   
 
-10) Your activity should look like this now. 
+9) Your activity should look like this now. 
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L4-activity-final.png)
 
