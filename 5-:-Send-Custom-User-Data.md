@@ -9,7 +9,7 @@ Profile parameters are stored in the visitor profile store and are persistent ac
 
 First, create a dictionary with the values that you send to pass to Target. For the sake of convenience, add this inside the welcomeMessageCampaign method so you don't have to worry about scope. 
 
-Here is a sample dictionary. You can copy paste this inside (void)welcomeMessageCampaign. The values for keys like userLevel and userMiles are hard-coded in this example. In general, you will be passing in the corresponding variables. 
+Here is a sample dictionary. The values for keys like userLevel and userMiles are hard-coded in this example. In general, you will be passing in the corresponding variables. 
 
     NSDictionary *targetParams = [[NSDictionary alloc] initWithObjectsAndKeys:
                                   @"platinum",@"userLevel",
@@ -33,21 +33,19 @@ Your call should look like this now
     ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"K5-welcome-message"
                                                                         defaultContent:@"Good afternoon"
                                                                         parameters:targetParams];
-Your welcomeMessageCampaign method should look like this 
+An example method should look like this 
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L7-params.png)
 
 
 ### Verify the data
 
-1) Go to AppDelegate.m
-
-2) In application didFinishLaunchingWithOptions, uncomment or add `[ADBMobile setDebugLogging:YES];`
+1) In application didFinishLaunchingWithOptions, uncomment or add `[ADBMobile setDebugLogging:YES];`
 This will print detailed debug logs. 
 
-3) Build the app
+2) Build the app
 
-4) Verify that the parameters are passed in the target call. Search for your target location name in your debug console. You will see a call to YOUR-CLIENT-CODE.tt.omtrdc.net with all the parameters that you just passed. 
+3) Verify that the parameters are passed in the target call. Search for your target location name in your debug console. You will see a call to YOUR-CLIENT-CODE.tt.omtrdc.net with all the parameters that you just passed. 
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-demo/master/wiki-images/L327-L7-debug.png)
 
