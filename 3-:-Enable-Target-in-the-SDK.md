@@ -10,7 +10,7 @@ Add your Target clientcode and timeout. The clientcode is unique to your account
 
 Make sure that the **Use HTTPS** option is checked in the Manage App Settings page in Adobe Mobile Services, all hits from  Target via HTTPS. If HTTPS isn't enabled, all calls in iOS9+ will be blocked unless you whitelist the Target server. 
 
-### Download an updated SDK or Update the config file 
+### Download the SDK or the config file 
 
 - Save the settings, get the latest SDK or download the config file from the UI.  
 - Update the SDK or the config file in your app. 
