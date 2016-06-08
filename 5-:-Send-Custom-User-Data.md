@@ -7,9 +7,7 @@ Profile parameters are stored in the visitor profile store and are persistent ac
 
 ### Create a dictionary 
 
-First, create a dictionary with the values that you send to pass to Target. For the sake of convenience, add this inside the welcomeMessageCampaign method so you don't have to worry about scope. 
-
-Here is a sample dictionary. The values for keys like userLevel and userMiles are hard-coded in this example. In general, you will be passing in the corresponding variables. 
+First, create a dictionary with the values that you send to pass to Target. Here is a sample dictionary. The values for keys like userLevel and userMiles are hard-coded in this example. In general, you will be passing in the corresponding variables. 
 
     NSDictionary *targetParams = [[NSDictionary alloc] initWithObjectsAndKeys:
                                   @"platinum",@"userLevel",
