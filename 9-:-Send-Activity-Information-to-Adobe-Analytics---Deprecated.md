@@ -1,3 +1,5 @@
+This methodology is deprecated. Please refer to the Analytics for Target integration available in the 4.11 SDK. 
+
 This section describes how Target mobile app Activity (also referred to as a Target campaign)  information can be sent to Adobe Analytics for postAhoc segmentation.  
 
 ### Pre-requisites 
